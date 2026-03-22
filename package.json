@@ -1,0 +1,17 @@
+{
+  "name": "qr-encode-cli",
+  "version": "1.0.0",
+  "description": "Generate QR codes from CLI with multiple output formats",
+  "main": "index.js",
+  "bin": {
+    "qr-encode": "index.js"
+  },
+  "scripts": {
+    "test": "node index.js \"Hello World\""
+  },
+  "keywords": ["qr", "qrcode", "cli", "encode"],
+  "license": "MIT",
+  "dependencies": {
+    "qrcode": "^1.5.3"
+  }
+}
